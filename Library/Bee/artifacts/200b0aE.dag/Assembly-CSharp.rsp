@@ -438,6 +438,7 @@
 -analyzer:"/Applications/Unity/Unity.app/Contents/Tools/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"/Applications/Unity/Unity.app/Contents/Tools/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
 "Assets/IgniteCoders/Simple Water Shader/Resources/WaterReflection.cs"
+"Assets/Scripts/MetalDetectorController.cs"
 "Assets/Scripts/ObjectSpawner.cs"
 "Assets/TutorialInfo/Scripts/Readme.cs"
 -langversion:9.0
