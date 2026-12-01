@@ -8,7 +8,7 @@ Architecture:            arm64
 Running under Rosetta:   NO
 Available memory:        24576 MB
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-103413" at "2026-12-01T12:39:58.924972Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-103427" at "2026-12-01T13:14:17.340796Z"
 
 COMMAND LINE ARGUMENTS:
 /Applications/Unity/Unity.app/Contents/MacOS/Unity
@@ -18,13 +18,13 @@ COMMAND LINE ARGUMENTS:
 -name
 AssetImportWorker1
 -projectPath
-/Users/103413/Documents/GitHub/repo-metaldetector
+/Volumes/Jesse/school/leerjaar 2/minor2/metaldetector-final/repo-metaldetector
 -logFile
 Logs/AssetImportWorker1.log
 -srvPort
-49684
+49378
 -licensingIpc
-LicenseClient-103413
+LicenseClient-103427
 -job-worker-count
 4
 -background-job-worker-count
@@ -32,8 +32,8 @@ LicenseClient-103413
 -gc-helper-count
 1
 -name AssetImport
-Successfully changed project path to: /Users/103413/Documents/GitHub/repo-metaldetector
-/Users/103413/Documents/GitHub/repo-metaldetector
+Successfully changed project path to: /Volumes/Jesse/school/leerjaar 2/minor2/metaldetector-final/repo-metaldetector
+/Volumes/Jesse/school/leerjaar 2/minor2/metaldetector-final/repo-metaldetector
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-bucket-allocator-granularity=16"
     "memorysetup-bucket-allocator-bucket-count=8"
@@ -69,12 +69,12 @@ Successfully changed project path to: /Users/103413/Documents/GitHub/repo-metald
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gfx=262144"
-Player connection [8408161920]  Target information:
+Player connection [8386682496]  Target information:
 
-Player connection [8408161920]  * "[IP] 145.118.6.47 [Port] 0 [Flags] 2 [Guid] 1094913497 [EditorId] 1094913497 [Version] 1048832 [Id] OSXEditor(0,Q630FNV5H4) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+Player connection [8386682496]  * "[IP] 145.118.6.35 [Port] 0 [Flags] 2 [Guid] 1513493377 [EditorId] 1513493377 [Version] 1048832 [Id] OSXEditor(0,XM7TN9L2K5) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
 
-Player connection [8408161920] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [8408161920] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [8386682496] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8386682496] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 4
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -86,11 +86,11 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 1.74 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 0.18 ms, found 0 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.0.77f1 (88f89d0d8b31)
 [Subsystems] Discovering subsystems at path /Applications/Unity/Unity.app/Contents/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path /Users/103413/Documents/GitHub/repo-metaldetector/Assets
+[Subsystems] Discovering subsystems at path /Volumes/Jesse/school/leerjaar 2/minor2/metaldetector-final/repo-metaldetector/Assets
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
  preferred device: Apple M4 (high power)
 Metal devices available: 1
@@ -101,30 +101,30 @@ Initialize mono
 Mono path[0] = '/Applications/Unity/Unity.app/Contents/Managed'
 Mono path[1] = '/Applications/Unity/Unity.app/Contents/MonoBleedingEdge/lib/mono/unityjit-macos'
 Mono config path = '/Applications/Unity/Unity.app/Contents/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56167
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56278
 Begin MonoManager ReloadAssembly
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              10fae8f3e15048e3a0fa143b6059f158
-  Correlation Id:          828fd28215e849aea21b541a4e4fd7d8
-  External correlation Id: 6974238223951659312
-  Machine Id:              pNi9eBlHG+FJs6epMSOvW18OcQw=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-103413" (connect: 0.00s, validation: 0.00s, handshake: 0.43s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-103413-notifications" at "2026-12-01T12:39:59.353455Z"
-[Licensing::Module] Licensing Background thread has ended after 0.43s
+  Session Id:              1a8424e3bfb440168e1666a7d224de87
+  Correlation Id:          eaf223af8bfaf1ce81c74fa12df3c30f
+  External correlation Id: 5263714475799173700
+  Machine Id:              jccHRiEOevEXIixAUm00/lzCGHA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-103427" (connect: 0.00s, validation: 0.00s, handshake: 0.44s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-103427-notifications" at "2026-12-01T13:14:17.781727Z"
+[Licensing::Module] Licensing Background thread has ended after 0.44s
 Registering precompiled unity dll's ...
 Register platform support module: /Applications/Unity/Unity.app/Contents/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
-Registered in 0.000718 seconds.
-- Loaded All Assemblies, in  0.196 seconds
+Registered in 0.001719 seconds.
+- Loaded All Assemblies, in  0.182 seconds
 Native extension for OSXStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.181 seconds
-Domain Reload Profiling: 377ms
-	BeginReloadAssembly (71ms)
+- Finished resetting the current domain, in  0.180 seconds
+Domain Reload Profiling: 362ms
+	BeginReloadAssembly (52ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
@@ -132,146 +132,97 @@ Domain Reload Profiling: 377ms
 		CreateAndSetChildDomain (0ms)
 	RebuildCommonClasses (19ms)
 	RebuildNativeTypeToScriptingClass (7ms)
-	initialDomainReloadingComplete (21ms)
-	LoadAllAssembliesAndSetupDomain (79ms)
-		LoadAssemblies (71ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (81ms)
+		LoadAssemblies (52ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (77ms)
-			TypeCache.Refresh (76ms)
-				TypeCache.ScanAssembly (68ms)
+		AnalyzeDomain (79ms)
+			TypeCache.Refresh (78ms)
+				TypeCache.ScanAssembly (71ms)
 			BuildScriptInfoCaches (0ms)
 			ResolveRequiredComponents (0ms)
-	FinalizeReload (181ms)
+	FinalizeReload (180ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (157ms)
+		SetupLoadedEditorAssemblies (156ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (19ms)
-			SetLoadedEditorAssemblies (3ms)
+			SetLoadedEditorAssemblies (2ms)
 			BeforeProcessingInitializeOnLoad (36ms)
 			ProcessInitializeOnLoadAttributes (78ms)
-			ProcessInitializeOnLoadMethodAttributes (22ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (0ms)
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-[CoreBusinessMetrics] Unexpected thread when updating session info.
-========================================================================
-Worker process is ready to serve import requests
-Import Worker Mode flag is 0x00
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-Begin MonoManager ReloadAssembly
-[Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: 9072403412731-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
-- Loaded All Assemblies, in  0.379 seconds
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 0.36 ms, found 2 plugins.
-Native extension for OSXStandalone target not found
-Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 0.50 ms, found 2 plugins.
-Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.370 seconds
-Domain Reload Profiling: 749ms
-	BeginReloadAssembly (64ms)
-		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (2ms)
-		BackupInstance (0ms)
-		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (12ms)
-	RebuildCommonClasses (18ms)
-	RebuildNativeTypeToScriptingClass (6ms)
-	initialDomainReloadingComplete (17ms)
-	LoadAllAssembliesAndSetupDomain (273ms)
-		LoadAssemblies (168ms)
-		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (133ms)
-			TypeCache.Refresh (98ms)
-				TypeCache.ScanAssembly (88ms)
-			BuildScriptInfoCaches (27ms)
-			ResolveRequiredComponents (6ms)
-	FinalizeReload (370ms)
-		ReleaseScriptCaches (0ms)
-		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (274ms)
-			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (1ms)
-			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (60ms)
-			ProcessInitializeOnLoadAttributes (187ms)
-			ProcessInitializeOnLoadMethodAttributes (23ms)
-			AfterProcessingInitializeOnLoad (1ms)
-			EditorAssembliesLoaded (0ms)
-		ExecutionOrderSort2 (0ms)
-		AwakeInstancesAfterBackupRestoration (1ms)
-WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-WARNING: Shader Unsupported: 'Universal Render Pipeline/VR/SpatialMapping/Wireframe' - All subshaders removed
-WARNING: Shader Did you use #pragma only_renderers and omit this platform?
-WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
-Launching external process: /Applications/Unity/Unity.app/Contents/Tools/UnityShaderCompiler
-Launched and connected shader compiler UnityShaderCompiler after 0.03 seconds
-Refreshing native plugins compatible for Editor in 0.51 ms, found 2 plugins.
-Preloading 0 native plugins for Editor in 0.00 ms.
-Unloading 15 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 6755 unused Assets / (3.2 MB). Loaded Objects now: 7438.
-Memory consumption went from 142.9 MB to 139.7 MB.
-Total: 5.114334 ms (FindLiveObjects: 0.585208 ms CreateObjectMapping: 0.146042 ms MarkObjects: 3.344333 ms  DeleteObjects: 1.038542 ms)
-
-========================================================================
-Received Import Request.
-  Time since last request: 45116.905144 seconds.
-  path: Assets/IgniteCoders/Simple Water Shader
-  artifactKey: Guid(f74c75448df5d4806876242aa14bd123) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/IgniteCoders/Simple Water Shader using Guid(f74c75448df5d4806876242aa14bd123) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '680ae36d29ca770d70e5b0bc547d2b23') in 0.002253583 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000034 seconds.
-  path: Assets/IgniteCoders/Simple Water Shader/Prefabs
-  artifactKey: Guid(659a758b0bea88342a8f7d3812ab9415) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/IgniteCoders/Simple Water Shader/Prefabs using Guid(659a758b0bea88342a8f7d3812ab9415) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fe5a99003f5c59c6fc014b0a9a354cd9') in 0.000340417 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/IgniteCoders
-  artifactKey: Guid(3cc7b06039ad74e639f1f95a2448877a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/IgniteCoders using Guid(3cc7b06039ad74e639f1f95a2448877a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2ae76b090436136a595f6c82f8c96535') in 0.00034825 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000031 seconds.
-  path: Assets/IgniteCoders/Simple Water Shader/Prefabs/WaterReflectionCamera.prefab
-  artifactKey: Guid(838c0bef810bfe94d8e33947c3cba7c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/IgniteCoders/Simple Water Shader/Prefabs/WaterReflectionCamera.prefab using Guid(838c0bef810bfe94d8e33947c3cba7c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '86ad3f4053ded1c4765b798fe9149d17') in 0.019460084 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/New Terrain.asset
-  artifactKey: Guid(15b65e0f3b78940deae3ca2f677ea437) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/New Terrain.asset using Guid(15b65e0f3b78940deae3ca2f677ea437) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0daa5bdc8ea4bf81582e1929de76916e') in 0.003397459 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Assertion failed on expression: 'IsFileCreated(assemblyPath)'
+Compilation Pipeline: Could not read file Packages/com.unity.test-framework/Tests/TestNewCustomAssembly/TestNewCustomAssembly.asmdef
+Fatal Error! Compilation Pipeline: Could not read file Packages/com.unity.test-framework/Tests/TestNewCustomAssembly/TestNewCustomAssembly.asmdef
+Obtained 36 stack frames.
+#0  0x00000187c6e5e8 in __pthread_kill
+#1  0x00000187bb0644 in abort
+#2  0x0000010704599c in __cxx_global_var_init.2
+#3  0x00000105b1610c in EditorMonoConsole::LogToConsoleImplementation(CppLogEntry&)
+#4  0x00000105b15c50 in EditorMonoConsole::LogToConsoleImplementation(DebugStringToFileData const&)
+#5  0x00000105b17880 in LogToConsoleImplementation(DebugStringToFileData const&)
+#6  0x0000010689b2c0 in DebugStringToFilePostprocessedStacktrace(DebugStringToFileData const&)
+#7  0x0000010689baf8 in DebugStringToFile(DebugStringToFileData const&)
+#8  0x000001061cbe9c in RegisterAssemblyDefinition(core::basic_string<char, core::StringStorageDefault<char>> const&)
+#9  0x0000010653d028 in UpdateScriptCompilationPipelineCaches(ScriptChanges const&, bool)
+#10 0x000001063ca4d4 in InitializeScriptPipelineCaches()
+#11 0x00000105c45c38 in Application::InitializeProject()
+#12 0x0000010704cde8 in -[EditorApplication applicationDidFinishLaunching:]
+#13 0x00000187d5b9bc in __CFNOTIFICATIONCENTER_IS_CALLING_OUT_TO_AN_OBSERVER__
+#14 0x00000187de808c in ___CFXRegistrationPost_block_invoke
+#15 0x00000187de7fd0 in _CFXRegistrationPost
+#16 0x00000187d2a3d0 in _CFXNotificationPost
+#17 0x0000018955f4a4 in -[NSNotificationCenter postNotificationName:object:userInfo:]
+#18 0x0000018c19c5e8 in -[NSApplication _postDidFinishNotification]
+#19 0x0000018c19c380 in -[NSApplication _sendFinishLaunchingNotification]
+#20 0x0000018c19a9c4 in -[NSApplication(NSAppleEventHandling) _handleAEOpenEvent:]
+#21 0x0000018c19a5d8 in -[NSApplication(NSAppleEventHandling) _handleCoreEvent:withReplyEvent:]
+#22 0x00000189587fbc in -[NSAppleEventManager dispatchRawAppleEvent:withRawReply:handlerRefCon:]
+#23 0x00000189587db4 in _NSAppleEventManagerGenericHandler
+#24 0x0000018ff97f34 in _AppleEventsCheckInAppWithBlock
+#25 0x0000018ff9788c in _AppleEventsCheckInAppWithBlock
+#26 0x0000018ff90fb8 in aeProcessAppleEvent
+#27 0x00000194aa4344 in AEProcessAppleEvent
+#28 0x0000018c194348 in _DPSNextEvent
+#29 0x0000018cd298b0 in -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]
+#30 0x0000018cd295bc in -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]
+#31 0x0000018c18713c in -[NSApplication run]
+#32 0x0000018c15f7b0 in NSApplicationMain
+#33 0x0000010706173c in EditorMain(int, char const**)
+#34 0x00000107061a9c in main
+#35 0x000001878ebe00 in start
