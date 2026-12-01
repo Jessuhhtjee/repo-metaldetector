@@ -440,6 +440,7 @@
 "Assets/IgniteCoders/Simple Water Shader/Resources/WaterReflection.cs"
 "Assets/Scripts/MetalDetectorController.cs"
 "Assets/Scripts/ObjectSpawner.cs"
+"Assets/Scripts/TerrainDigging.cs"
 "Assets/TutorialInfo/Scripts/Readme.cs"
 -langversion:9.0
 /deterministic
