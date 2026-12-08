@@ -3,17 +3,20 @@ using UnityEngine;
 
 public class MetalDetectorController : MonoBehaviour
 {
-    [Header("Detection")]
+    [Header("Detection Settings")]
     public Transform detectionOrigin;
     public float detectionRadius = 10f;
-    public float digRadius = 1.5f;
+    public float digRadius = 3f;
 
-    [Header("Sound")]
+    [Header("Sound Settings")]
     public AudioSource audioSource;
     public float minVolume = 0.1f;
     public float maxVolume = 1f;
     public float minPitch = 0.8f;
     public float maxPitch = 2f;
+
+    [Header("Terrain Digging")]
+    public TerrainDigging terrainDigging;
 
     private GameObject closestObject;
     private float closestDistance;
@@ -23,8 +26,24 @@ public class MetalDetectorController : MonoBehaviour
         if (detectionOrigin == null)
             detectionOrigin = transform;
 
+        if (audioSource == null)
+        {
+            Debug.LogError("Geen AudioSource gekoppeld!");
+            enabled = false;
+            return;
+        }
+
+        if (audioSource.clip == null)
+        {
+            Debug.LogError("Geen AudioClip gekoppeld!");
+            enabled = false;
+            return;
+        }
+
         audioSource.loop = true;
         audioSource.spatialBlend = 0f;
+
+        Debug.Log("Metal Detector gestart!");
     }
 
     void Update()
@@ -71,10 +90,16 @@ public class MetalDetectorController : MonoBehaviour
             (closestDistance / detectionRadius);
 
         audioSource.volume = Mathf.Lerp(
-            minVolume, maxVolume, intensity);
+            minVolume,
+            maxVolume,
+            intensity
+        );
 
         audioSource.pitch = Mathf.Lerp(
-            minPitch, maxPitch, intensity);
+            minPitch,
+            maxPitch,
+            intensity
+        );
 
         if (!audioSource.isPlaying)
             audioSource.Play();
@@ -85,17 +110,27 @@ public class MetalDetectorController : MonoBehaviour
         if (closestObject == null)
             return;
 
-        if (closestDistance <= digRadius)
+        if (closestDistance <= digRadius &&
+            Input.GetKeyDown(KeyCode.F))
         {
-            if (Input.GetKeyDown(KeyCode.F))
-            {
-                DigObject();
-            }
+            DigObject();
         }
     }
 
     void DigObject()
     {
+        Vector3 objectPosition =
+            closestObject.transform.position;
+
+        if (terrainDigging != null)
+        {
+            terrainDigging.DigAtPosition(objectPosition);
+        }
+        else
+        {
+            Debug.LogWarning("TerrainDigging is niet gekoppeld!");
+        }
+
         Debug.Log("Je hebt een voorwerp opgegraven!");
 
         Destroy(closestObject);
