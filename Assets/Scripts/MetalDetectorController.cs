@@ -1,5 +1,7 @@
 
 using UnityEngine;
+using UnityEngine.InputSystem;
+using TMPro;
 
 public class MetalDetectorController : MonoBehaviour
 {
@@ -18,14 +20,49 @@ public class MetalDetectorController : MonoBehaviour
     [Header("Terrain Digging")]
     public TerrainDigging terrainDigging;
 
+    [Header("Canvas UI")]
+    public TMP_Text hit;
+    public TMP_Text pointsText;
+
     private GameObject closestObject;
     private float closestDistance;
 
-    void Start()
+    private int points = 0;
+
+    void Awake()
     {
+        // Detection origin automatisch instellen
         if (detectionOrigin == null)
             detectionOrigin = transform;
 
+        // Punten op nul zetten
+        points = 0;
+
+        // Points zichtbaar maken
+        if (pointsText != null)
+        {
+            pointsText.gameObject.SetActive(true);
+            pointsText.text = "Points: 0";
+        }
+        else
+        {
+            Debug.LogError("Points TMP is niet gekoppeld!");
+        }
+
+        // Hit verbergen bij het starten
+        if (hit != null)
+        {
+            hit.text = "";
+            hit.gameObject.SetActive(false);
+        }
+        else
+        {
+            Debug.LogError("Hit TMP is niet gekoppeld!");
+        }
+    }
+
+    void Start()
+    {
         if (audioSource == null)
         {
             Debug.LogError("Geen AudioSource gekoppeld!");
@@ -50,6 +87,7 @@ public class MetalDetectorController : MonoBehaviour
     {
         FindClosestObject();
         UpdateDetectorSound();
+        UpdateHitText();
         CheckDigInput();
     }
 
@@ -63,6 +101,9 @@ public class MetalDetectorController : MonoBehaviour
 
         foreach (GameObject obj in objects)
         {
+            if (obj == null)
+                continue;
+
             float distance = Vector3.Distance(
                 detectionOrigin.position,
                 obj.transform.position
@@ -105,13 +146,31 @@ public class MetalDetectorController : MonoBehaviour
             audioSource.Play();
     }
 
+    void UpdateHitText()
+    {
+        if (hit == null)
+            return;
+
+        bool canDig =
+            closestObject != null &&
+            closestDistance <= digRadius;
+
+        hit.gameObject.SetActive(canDig);
+
+        if (canDig)
+        {
+            hit.text = "Druk op F om op te graven";
+        }
+    }
+
     void CheckDigInput()
     {
         if (closestObject == null)
             return;
 
         if (closestDistance <= digRadius &&
-            Input.GetKeyDown(KeyCode.F))
+            Keyboard.current != null &&
+            Keyboard.current.fKey.wasPressedThisFrame)
         {
             DigObject();
         }
@@ -119,47 +178,52 @@ public class MetalDetectorController : MonoBehaviour
 
     void DigObject()
     {
+        if (closestObject == null)
+            return;
+
         Vector3 objectPosition =
             closestObject.transform.position;
 
+        // Terrain kuiltje maken
         if (terrainDigging != null)
         {
             terrainDigging.DigAtPosition(objectPosition);
         }
         else
         {
-            Debug.LogWarning("TerrainDigging is niet gekoppeld!");
+            Debug.LogWarning(
+                "TerrainDigging is niet gekoppeld!"
+            );
         }
+
+        // 1 punt erbij
+        points++;
+
+        // Points UI bijwerken
+        UpdatePointsUI();
 
         Debug.Log("Je hebt een voorwerp opgegraven!");
 
+        // Voorwerp verwijderen
         Destroy(closestObject);
 
         closestObject = null;
+
+        // Geluid stoppen
         audioSource.Stop();
+
+        // Hit tekst verbergen
+        if (hit != null)
+        {
+            hit.gameObject.SetActive(false);
+        }
     }
 
-    void OnGUI()
+    void UpdatePointsUI()
     {
-        if (closestObject != null &&
-            closestDistance <= digRadius)
+        if (pointsText != null)
         {
-            GUIStyle style = new GUIStyle();
-
-            style.fontSize = 24;
-            style.normal.textColor = Color.white;
-            style.alignment = TextAnchor.MiddleCenter;
-
-            GUI.Label(
-                new Rect(
-                    Screen.width / 2 - 150,
-                    Screen.height - 150,
-                    300,
-                    50
-                ),
-                "Druk op F om op te graven",
-                style
-            );
+            pointsText.text = "Points: " + points;
         }
     }
 }
